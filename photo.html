@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="한성대학교 AI·소프트웨어학과 2606006 송의섭 프로필 홈페이지">
+<title>사진 | 송의섭 프로필</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎻</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== 상단 메뉴 (모든 페이지 공통) ===== -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">송의섭<span>.</span>profile</a>
+    <nav id="mainNav">
+      <ul>
+        <li><a href="index.html">홈</a></li>
+        <li><a href="about.html">자기소개</a></li>
+        <li><a href="photo.html">사진</a></li>
+        <li><a href="interests.html">관심사</a></li>
+        <li><a href="major.html">학과소개</a></li>
+        <li><a href="career.html">하는 일·경력</a></li>
+        <li><a href="timetable.html">시간표</a></li>
+        <li><a href="join.html">회원가입</a></li>
+        <li><a href="guide.html" class="guide-link">📋 채점 안내</a></li>
+        <li><a href="https://www.hansung.ac.kr" target="_blank" class="ext">한성대학교 ↗</a></li>
+      </ul>
+    </nav>
+    <button id="menuToggle" class="icon-btn" aria-label="메뉴 열기">☰</button>
+    <button id="themeBtn" class="icon-btn" title="다크 모드 전환">🌙</button>
+  </div>
+</header>
+
+<main>
+  <div class="page-head">
+    <div class="eyebrow">PHOTO</div>
+    <h1>사진</h1>
+    <p>필터 버튼과 밝기 조절 바로 프로필 사진을 꾸며 보세요.</p>
+  </div>
+
+  <div class="photo-layout">
+    <div>
+      <div class="photo-stage">
+        <img id="mainPhoto" src="images/face.jpg" onerror="this.onerror=null; this.src='images/avatar.svg';" alt="송의섭 프로필 사진">
+      </div>
+      <p id="photoCaption">사진에 마우스를 올려 보세요 🖱️</p>
+    </div>
+
+    <aside class="card">
+      <h3 style="margin-top:0; color:var(--title);">🎨 필터</h3>
+      <div class="filter-btns">
+        <button class="btn small on" data-filter="none">1 원본</button>
+        <button class="btn small outline" data-filter="gray">2 흑백</button>
+        <button class="btn small outline" data-filter="sepia">3 세피아</button>
+        <button class="btn small outline" data-filter="vivid">4 선명하게</button>
+        <button class="btn small outline" data-filter="cool">5 시원하게</button>
+        <button class="btn small outline" data-filter="blur">6 흐리게</button>
+      </div>
+      <p class="note">키보드 숫자 1~6 키로도 바꿀 수 있어요.</p>
+
+      <h3 style="color:var(--title);">☀️ 밝기</h3>
+      <div class="range-row">
+        <input type="range" id="brightRange" min="50" max="150" value="100">
+        <b id="brightValue">100%</b>
+      </div>
+
+      <h3 style="color:var(--title);">🔍 확대</h3>
+      <p style="margin:0;">사진을 <b>더블클릭</b>하면 확대/축소돼요.</p>
+
+      <div class="btn-row">
+        <button id="resetPhoto" class="btn outline small">↺ 원래대로</button>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<!-- ===== 바닥글 (모든 페이지 공통) ===== -->
+<footer class="site-footer">
+  <p>© 2026 송의섭 · 한성대학교 미래플러스대학 AI·소프트웨어학과 2606006<br>
+  HTML · CSS · JavaScript 기말과제 ·
+  <a href="https://www.hansung.ac.kr" target="_blank">한성대학교 홈페이지</a> ·
+  <a href="https://hansung.ac.kr/futureplus/746/subview.do" target="_blank">학과 홈페이지</a> ·
+  <a href="guide.html">📋 채점 안내</a></p>
+</footer>
+
+<button id="topBtn" aria-label="맨 위로">↑</button>
+
+<script src="js/common.js"></script>
+<script src="js/chatbot.js"></script>
+<script src="js/photo.js"></script>
+</body>
+</html>

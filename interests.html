@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="한성대학교 AI·소프트웨어학과 2606006 송의섭 프로필 홈페이지">
+<title>관심사 | 송의섭 프로필</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎻</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== 상단 메뉴 (모든 페이지 공통) ===== -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">송의섭<span>.</span>profile</a>
+    <nav id="mainNav">
+      <ul>
+        <li><a href="index.html">홈</a></li>
+        <li><a href="about.html">자기소개</a></li>
+        <li><a href="photo.html">사진</a></li>
+        <li><a href="interests.html">관심사</a></li>
+        <li><a href="major.html">학과소개</a></li>
+        <li><a href="career.html">하는 일·경력</a></li>
+        <li><a href="timetable.html">시간표</a></li>
+        <li><a href="join.html">회원가입</a></li>
+        <li><a href="guide.html" class="guide-link">📋 채점 안내</a></li>
+        <li><a href="https://www.hansung.ac.kr" target="_blank" class="ext">한성대학교 ↗</a></li>
+      </ul>
+    </nav>
+    <button id="menuToggle" class="icon-btn" aria-label="메뉴 열기">☰</button>
+    <button id="themeBtn" class="icon-btn" title="다크 모드 전환">🌙</button>
+  </div>
+</header>
+
+<main>
+  <div class="page-head">
+    <div class="eyebrow">INTERESTS</div>
+    <h1>관심사</h1>
+    <p>카드를 누르면 자세한 이야기가 나오고, ♥ 버튼으로 공감을 표시할 수 있어요.</p>
+  </div>
+
+  <div id="interestHint">카드에 마우스를 올려 보세요 👀</div>
+
+  <div class="grid grid-4">
+    <div class="interest-card" data-key="exercise">
+      <div class="emoji">💪</div><h3>운동</h3><p>몸과 마음을 건강하게</p>
+      <button class="like-btn">♡ <span>0</span></button>
+    </div>
+    <div class="interest-card" data-key="youtube">
+      <div class="emoji">📺</div><h3>유튜브</h3><p>쉬는 시간의 즐거움</p>
+      <button class="like-btn">♡ <span>0</span></button>
+    </div>
+    <div class="interest-card" data-key="violin">
+      <div class="emoji">🎻</div><h3>바이올린</h3><p>나의 특기</p>
+      <button class="like-btn">♡ <span>0</span></button>
+    </div>
+    <div class="interest-card" data-key="ai">
+      <div class="emoji">💻</div><h3>AI · 프로그래밍</h3><p>요즘 배우고 있는 것</p>
+      <button class="like-btn">♡ <span>0</span></button>
+    </div>
+  </div>
+
+  <section class="section violin-box" id="violin">
+    <h2>🎻 바이올린 연주 체험</h2>
+    <p>제 특기인 바이올린 소리를 직접 내 보세요! 키보드 <b>A S D F G H J K</b> 키를 누르고 있거나, 아래 건반을 누르면 소리가 나요.</p>
+    <div class="keys" id="violinKeys"></div>
+    <div class="song-btns">
+      <button class="btn small" data-song="twinkle">▶ 작은 별 자동 연주</button>
+      <button class="btn small" data-song="joy">▶ 환희의 송가 자동 연주</button>
+    </div>
+    <p class="violin-tip">💡 웹 오디오(Web Audio API)로 톱니파 소리에 필터와 비브라토(떨림)를 더해 바이올린처럼 들리게 만들었어요.</p>
+  </section>
+</main>
+
+<!-- ===== 바닥글 (모든 페이지 공통) ===== -->
+<footer class="site-footer">
+  <p>© 2026 송의섭 · 한성대학교 미래플러스대학 AI·소프트웨어학과 2606006<br>
+  HTML · CSS · JavaScript 기말과제 ·
+  <a href="https://www.hansung.ac.kr" target="_blank">한성대학교 홈페이지</a> ·
+  <a href="https://hansung.ac.kr/futureplus/746/subview.do" target="_blank">학과 홈페이지</a> ·
+  <a href="guide.html">📋 채점 안내</a></p>
+</footer>
+
+<button id="topBtn" aria-label="맨 위로">↑</button>
+
+<script src="js/common.js"></script>
+<script src="js/chatbot.js"></script>
+<script src="js/interests.js"></script>
+<script src="js/violin.js"></script>
+</body>
+</html>

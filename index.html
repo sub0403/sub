@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="한성대학교 AI·소프트웨어학과 2606006 송의섭 프로필 홈페이지">
+<title>홈 | 송의섭 프로필</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎻</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== 상단 메뉴 (모든 페이지 공통) ===== -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">송의섭<span>.</span>profile</a>
+    <nav id="mainNav">
+      <ul>
+        <li><a href="index.html">홈</a></li>
+        <li><a href="about.html">자기소개</a></li>
+        <li><a href="photo.html">사진</a></li>
+        <li><a href="interests.html">관심사</a></li>
+        <li><a href="major.html">학과소개</a></li>
+        <li><a href="career.html">하는 일·경력</a></li>
+        <li><a href="timetable.html">시간표</a></li>
+        <li><a href="join.html">회원가입</a></li>
+        <li><a href="guide.html" class="guide-link">📋 채점 안내</a></li>
+        <li><a href="https://www.hansung.ac.kr" target="_blank" class="ext">한성대학교 ↗</a></li>
+      </ul>
+    </nav>
+    <button id="menuToggle" class="icon-btn" aria-label="메뉴 열기">☰</button>
+    <button id="themeBtn" class="icon-btn" title="다크 모드 전환">🌙</button>
+  </div>
+</header>
+
+<main>
+  <a class="grade-banner" href="guide.html">
+    <span class="gb-icon">📋</span>
+    <span><b>교수님, 채점 안내 페이지를 준비했습니다.</b><br>
+    과제 필수 항목이 어디에 어떻게 들어갔는지, 참신한 점은 무엇인지 한 페이지에 정리했어요.</span>
+    <span class="gb-go">바로 보기 →</span>
+  </a>
+
+  <section class="hero">
+    <img class="hero-photo" src="images/face.jpg" onerror="this.onerror=null; this.src='images/avatar.svg';" alt="송의섭 사진">
+    <div>
+      <p class="hello">👋 안녕하세요, 반갑습니다!</p>
+      <h1>AI·소프트웨어를 배우는<br>송의섭입니다</h1>
+      <p class="typing"><span id="typingText"></span><span class="cursor">&nbsp;</span></p>
+      <div class="hero-chips">
+        <span class="tag">한성대학교 미래플러스대학</span>
+        <span class="tag">AI·소프트웨어학과</span>
+        <span class="tag">2606006</span>
+      </div>
+      <div class="btn-row">
+        <a class="btn" href="about.html">자기소개 보기</a>
+        <button class="btn outline" id="askBotBtn">🐶 의섭봇에게 물어보기</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="today-box">
+    <div class="card">
+      <p class="label">🕒 지금 시각</p>
+      <div class="clock" id="clock">--:--:--</div>
+      <p class="label" id="todayText"></p>
+    </div>
+    <div class="card">
+      <p class="label">⏰ 다음 수업까지</p>
+      <div class="clock" id="countdown">-</div>
+      <p class="label" id="nextName"></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">메뉴 바로가기</h2>
+    <div class="grid grid-4">
+      <a class="menu-card reveal" href="about.html"><div class="emoji">🙋</div><h3>자기소개</h3><p>저는 이런 사람이에요</p></a>
+      <a class="menu-card reveal" href="photo.html"><div class="emoji">📷</div><h3>사진</h3><p>필터로 꾸며 보는 프로필 사진</p></a>
+      <a class="menu-card reveal" href="interests.html"><div class="emoji">🎻</div><h3>관심사</h3><p>운동 · 유튜브 · 바이올린 연주 체험</p></a>
+      <a class="menu-card reveal" href="major.html"><div class="emoji">🏫</div><h3>학과소개</h3><p>한성대 AI·소프트웨어학과</p></a>
+      <a class="menu-card reveal" href="career.html"><div class="emoji">⚡</div><h3>하는 일·경력</h3><p>포스코 · 전기기사</p></a>
+      <a class="menu-card reveal" href="timetable.html"><div class="emoji">🗓️</div><h3>시간표</h3><p>2026년 2학기 토요일 수업</p></a>
+      <a class="menu-card reveal" href="join.html"><div class="emoji">📝</div><h3>회원가입</h3><p>실시간 입력 검사 폼</p></a>
+      <a class="menu-card reveal" href="https://www.hansung.ac.kr" target="_blank"><div class="emoji">🔗</div><h3>한성대학교 ↗</h3><p>학교 홈페이지로 이동</p></a>
+    </div>
+  </section>
+
+  <p class="note" id="visitText" style="text-align:center; margin-top:36px;"></p>
+</main>
+
+<!-- ===== 바닥글 (모든 페이지 공통) ===== -->
+<footer class="site-footer">
+  <p>© 2026 송의섭 · 한성대학교 미래플러스대학 AI·소프트웨어학과 2606006<br>
+  HTML · CSS · JavaScript 기말과제 ·
+  <a href="https://www.hansung.ac.kr" target="_blank">한성대학교 홈페이지</a> ·
+  <a href="https://hansung.ac.kr/futureplus/746/subview.do" target="_blank">학과 홈페이지</a> ·
+  <a href="guide.html">📋 채점 안내</a></p>
+</footer>
+
+<button id="topBtn" aria-label="맨 위로">↑</button>
+
+<script src="js/common.js"></script>
+<script src="js/chatbot.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

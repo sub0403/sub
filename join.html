@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="한성대학교 AI·소프트웨어학과 2606006 송의섭 프로필 홈페이지">
+<title>회원가입 | 송의섭 프로필</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎻</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== 상단 메뉴 (모든 페이지 공통) ===== -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">송의섭<span>.</span>profile</a>
+    <nav id="mainNav">
+      <ul>
+        <li><a href="index.html">홈</a></li>
+        <li><a href="about.html">자기소개</a></li>
+        <li><a href="photo.html">사진</a></li>
+        <li><a href="interests.html">관심사</a></li>
+        <li><a href="major.html">학과소개</a></li>
+        <li><a href="career.html">하는 일·경력</a></li>
+        <li><a href="timetable.html">시간표</a></li>
+        <li><a href="join.html">회원가입</a></li>
+        <li><a href="guide.html" class="guide-link">📋 채점 안내</a></li>
+        <li><a href="https://www.hansung.ac.kr" target="_blank" class="ext">한성대학교 ↗</a></li>
+      </ul>
+    </nav>
+    <button id="menuToggle" class="icon-btn" aria-label="메뉴 열기">☰</button>
+    <button id="themeBtn" class="icon-btn" title="다크 모드 전환">🌙</button>
+  </div>
+</header>
+
+<main>
+  <div class="page-head" style="text-align:center;">
+    <div class="eyebrow">JOIN</div>
+    <h1>회원가입</h1>
+    <p><span class="req">*</span> 표시는 필수 항목이에요. 전화번호·이메일 등은 가상 정보로 입력해도 돼요.</p>
+  </div>
+
+  <form id="joinForm" class="join-form" action="#" method="post" novalidate>
+    <fieldset>
+      <legend>① 계정 정보</legend>
+      <div class="field">
+        <label for="userId">아이디<span class="req">*</span></label>
+        <div>
+          <input type="text" id="userId" name="userId" maxlength="12" placeholder="영문·숫자 4~12자">
+          <span class="msg" id="idMsg"></span>
+        </div>
+      </div>
+      <div class="field">
+        <label for="pw">비밀번호<span class="req">*</span></label>
+        <div>
+          <input type="password" id="pw" name="pw" maxlength="20" placeholder="영문 + 숫자 8자 이상">
+          <div class="meter"><div id="pwBar"></div></div>
+          <span class="msg" id="pwMsg"></span>
+        </div>
+      </div>
+      <div class="field">
+        <label for="pw2">비밀번호 확인<span class="req">*</span></label>
+        <div>
+          <input type="password" id="pw2" name="pw2" maxlength="20" placeholder="비밀번호를 한 번 더 입력">
+          <span class="msg" id="pw2Msg"></span>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>② 개인 정보</legend>
+      <div class="field">
+        <label for="userName">이름<span class="req">*</span></label>
+        <div><input type="text" id="userName" name="userName" maxlength="10" placeholder="홍길동"><span class="msg" id="nameMsg"></span></div>
+      </div>
+      <div class="field">
+        <label for="email">이메일<span class="req">*</span></label>
+        <div><input type="email" id="email" name="email" placeholder="id@host.com"><span class="msg" id="emailMsg"></span></div>
+      </div>
+      <div class="field">
+        <label for="phone">전화번호</label>
+        <div><input type="tel" id="phone" name="phone" maxlength="13" placeholder="010-0000-0000"><span class="msg" id="phoneMsg">숫자만 입력하면 '-'가 자동으로 들어가요.</span></div>
+      </div>
+      <div class="field">
+        <label for="birth">생일</label>
+        <div><input type="date" id="birth" name="birth"><span class="msg" id="birthMsg"></span></div>
+      </div>
+      <div class="field">
+        <div class="label">성별<span class="req">*</span></div>
+        <div>
+          <label class="choice"><input type="radio" name="gender" value="남"> 남</label>
+          <label class="choice"><input type="radio" name="gender" value="여"> 여</label>
+          <span class="msg" id="genderMsg"></span>
+        </div>
+      </div>
+      <div class="field">
+        <label for="grade">학년</label>
+        <div>
+          <select id="grade" name="grade">
+            <option value="1학년" selected>1학년</option>
+            <option value="2학년">2학년</option>
+            <option value="3학년">3학년</option>
+            <option value="4학년">4학년</option>
+          </select>
+          <span class="msg" id="gradeMsg"></span>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>③ 관심 정보</legend>
+      <div class="field">
+        <div class="label">관심 분야<span class="req">*</span></div>
+        <div>
+          <label class="choice"><input type="checkbox" name="interest" value="HTML"> HTML</label>
+          <label class="choice"><input type="checkbox" name="interest" value="CSS"> CSS</label>
+          <label class="choice"><input type="checkbox" name="interest" value="JavaScript"> JavaScript</label>
+          <label class="choice"><input type="checkbox" name="interest" value="C언어"> C언어</label>
+          <label class="choice"><input type="checkbox" name="interest" value="AI"> AI</label>
+          <span class="msg" id="interestMsg">1개 이상 골라 주세요.</span>
+        </div>
+      </div>
+      <div class="field">
+        <label for="favColor">좋아하는 색</label>
+        <div><input type="color" id="favColor" name="favColor" value="#4682b4"><span id="colorPreview" style="background-color:#4682b4;">#4682b4</span></div>
+      </div>
+      <div class="field">
+        <label for="rating">홈페이지 만족도</label>
+        <div class="range-row" style="max-width:360px;">
+          <input type="range" id="rating" name="rating" min="1" max="5" value="5">
+          <b id="ratingStars">★★★★★</b>
+        </div>
+      </div>
+      <div class="field">
+        <label for="photoFile">프로필 사진</label>
+        <div>
+          <input type="file" id="photoFile" name="photoFile" accept="image/*">
+          <br><img id="previewImg" alt="선택한 사진 미리보기">
+        </div>
+      </div>
+      <div class="field">
+        <label for="intro">자기소개</label>
+        <div>
+          <textarea id="intro" name="intro" rows="4" maxlength="200" placeholder="간단히 자기소개를 써 주세요"></textarea>
+          <span class="msg" id="introMsg">0 / 200자</span>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>④ 약관 동의</legend>
+      <div class="field">
+        <div class="label">개인정보<span class="req">*</span></div>
+        <div>
+          <label class="choice"><input type="checkbox" id="agree" name="agree"> 개인정보 수집·이용에 동의합니다.</label>
+          <span class="msg" id="agreeMsg">과제용 페이지라서 입력한 정보는 어디에도 저장되지 않아요.</span>
+        </div>
+      </div>
+    </fieldset>
+
+    <div class="form-btns">
+      <input type="submit" class="btn" value="가입하기">
+      <input type="reset" class="btn outline" value="다시 쓰기">
+    </div>
+  </form>
+</main>
+
+<!-- ===== 바닥글 (모든 페이지 공통) ===== -->
+<footer class="site-footer">
+  <p>© 2026 송의섭 · 한성대학교 미래플러스대학 AI·소프트웨어학과 2606006<br>
+  HTML · CSS · JavaScript 기말과제 ·
+  <a href="https://www.hansung.ac.kr" target="_blank">한성대학교 홈페이지</a> ·
+  <a href="https://hansung.ac.kr/futureplus/746/subview.do" target="_blank">학과 홈페이지</a> ·
+  <a href="guide.html">📋 채점 안내</a></p>
+</footer>
+
+<button id="topBtn" aria-label="맨 위로">↑</button>
+
+<script src="js/common.js"></script>
+<script src="js/chatbot.js"></script>
+<script src="js/join.js"></script>
+</body>
+</html>

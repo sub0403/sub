@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="한성대학교 AI·소프트웨어학과 2606006 송의섭 프로필 홈페이지">
+<title>시간표 | 송의섭 프로필</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎻</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== 상단 메뉴 (모든 페이지 공통) ===== -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">송의섭<span>.</span>profile</a>
+    <nav id="mainNav">
+      <ul>
+        <li><a href="index.html">홈</a></li>
+        <li><a href="about.html">자기소개</a></li>
+        <li><a href="photo.html">사진</a></li>
+        <li><a href="interests.html">관심사</a></li>
+        <li><a href="major.html">학과소개</a></li>
+        <li><a href="career.html">하는 일·경력</a></li>
+        <li><a href="timetable.html">시간표</a></li>
+        <li><a href="join.html">회원가입</a></li>
+        <li><a href="guide.html" class="guide-link">📋 채점 안내</a></li>
+        <li><a href="https://www.hansung.ac.kr" target="_blank" class="ext">한성대학교 ↗</a></li>
+      </ul>
+    </nav>
+    <button id="menuToggle" class="icon-btn" aria-label="메뉴 열기">☰</button>
+    <button id="themeBtn" class="icon-btn" title="다크 모드 전환">🌙</button>
+  </div>
+</header>
+
+<main>
+  <div class="page-head">
+    <div class="eyebrow">TIMETABLE</div>
+    <h1>나의 시간표</h1>
+    <p>2026년 2학기 · 수업 칸을 누르면 자세한 정보가 나와요. 오늘 요일은 노란색으로 표시돼요.</p>
+  </div>
+
+  <div class="stat-row">
+    <div class="stat"><strong id="statCount">-</strong><span>수강 과목</span></div>
+    <div class="stat"><strong id="statHours">-</strong><span>주간 수업 시간</span></div>
+    <div class="stat"><strong id="statDays">-</strong><span>수업 요일</span></div>
+    <div class="stat"><strong id="statNext">-</strong><span>다음 수업까지</span></div>
+  </div>
+
+  <div class="tt-wrap section" style="margin-top:24px;">
+    <table class="tt" id="ttTable"></table>
+  </div>
+
+  <div class="tt-side">
+    <div class="card" id="courseDetail">
+      <h3>📘 수업 정보</h3>
+      <p class="note">시간표에서 수업을 눌러 보세요.</p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0; color:var(--title);">🖼️ 학교 시스템 원본</h3>
+      <p class="note" style="margin:0;">학교 시스템에서 출력한 시간표 원본 이미지예요.</p>
+      <button class="btn outline small" style="margin-top:12px;" data-toggle="ttImageBox" data-open="원본 이미지 보기 ▼" data-close="이미지 닫기 ▲">원본 이미지 보기 ▼</button>
+    </div>
+  </div>
+  <div id="ttImageBox" class="hidden-box">
+    <img src="images/timetable.png" alt="학교 시스템에서 출력한 송의섭 시간표 원본">
+  </div>
+</main>
+
+<!-- ===== 바닥글 (모든 페이지 공통) ===== -->
+<footer class="site-footer">
+  <p>© 2026 송의섭 · 한성대학교 미래플러스대학 AI·소프트웨어학과 2606006<br>
+  HTML · CSS · JavaScript 기말과제 ·
+  <a href="https://www.hansung.ac.kr" target="_blank">한성대학교 홈페이지</a> ·
+  <a href="https://hansung.ac.kr/futureplus/746/subview.do" target="_blank">학과 홈페이지</a> ·
+  <a href="guide.html">📋 채점 안내</a></p>
+</footer>
+
+<button id="topBtn" aria-label="맨 위로">↑</button>
+
+<script src="js/common.js"></script>
+<script src="js/chatbot.js"></script>
+<script src="js/timetable.js"></script>
+</body>
+</html>

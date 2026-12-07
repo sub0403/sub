@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 380">
+  <rect width="300" height="380" fill="#dbe9f6"/>
+  <circle cx="150" cy="140" r="68" fill="#4682b4"/>
+  <path d="M40 380c0-70 50-120 110-120s110 50 110 120z" fill="#4682b4"/>
+  <text x="150" y="350" font-family="sans-serif" font-size="20" fill="#fff" text-anchor="middle">images/face.jpg 를 넣어 주세요</text>
+</svg>
